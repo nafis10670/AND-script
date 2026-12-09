@@ -1,0 +1,290 @@
+{
+  "W0_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.04572248228422389,
+    "ci95_low": 0.012358200242209358,
+    "ci95_high": 0.07773302826407187,
+    "bootstrap_probability_left_better": 0.998,
+    "fraction_names_left_better": 0.625
+  },
+  "W0_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.0180215911080966,
+    "ci95_low": -0.0025975211980254747,
+    "ci95_high": 0.03844152046248666,
+    "bootstrap_probability_left_better": 0.957,
+    "fraction_names_left_better": 0.525
+  },
+  "W0_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.07429230328891506,
+    "ci95_low": -0.09951603547607399,
+    "ci95_high": -0.04985673457094389,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.325
+  },
+  "W1_minus_R1": {
+    "n_names": 160,
+    "mean_difference": -0.027700891176127285,
+    "ci95_low": -0.05969056947819116,
+    "ci95_high": 0.004223460332583457,
+    "bootstrap_probability_left_better": 0.0472,
+    "fraction_names_left_better": 0.45
+  },
+  "W1_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.12001478557313897,
+    "ci95_low": -0.13812604800980854,
+    "ci95_high": -0.1017058301451877,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.06875
+  },
+  "R1_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.027700891176127285,
+    "ci95_low": -0.004223460332583482,
+    "ci95_high": 0.05969056947819112,
+    "bootstrap_probability_left_better": 0.9528,
+    "fraction_names_left_better": 0.55
+  },
+  "R1_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.09231389439701168,
+    "ci95_low": -0.11653621281417927,
+    "ci95_high": -0.06804635449926832,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.31875
+  },
+  "P0_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.07127392534902836,
+    "ci95_low": 0.0348401101205717,
+    "ci95_high": 0.10758367271593089,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.625
+  },
+  "P0_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.043573034172901086,
+    "ci95_low": 0.022048237527430736,
+    "ci95_high": 0.0649136982762111,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.625
+  },
+  "P0_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.04874086022411058,
+    "ci95_low": -0.07612155110728572,
+    "ci95_high": -0.02201112881506029,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.45
+  },
+  "P1_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.12001478557313897,
+    "ci95_low": 0.1017058301451877,
+    "ci95_high": 0.13812604800980854,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.925
+  },
+  "P1_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.09231389439701168,
+    "ci95_low": 0.06804635449926831,
+    "ci95_high": 0.11653621281417925,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.65625
+  },
+  "A1_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.12271330593073493,
+    "ci95_low": 0.10412411557088115,
+    "ci95_high": 0.1409763190479908,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.925
+  },
+  "A1_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.09501241475460764,
+    "ci95_low": 0.07083090694905432,
+    "ci95_high": 0.11934432856006193,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.725
+  },
+  "A1_minus_P1": {
+    "n_names": 160,
+    "mean_difference": 0.002698520357595963,
+    "ci95_low": -0.0007269376850816429,
+    "ci95_high": 0.0066932312237304266,
+    "bootstrap_probability_left_better": 0.9362,
+    "fraction_names_left_better": 0.25
+  },
+  "A2_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.08393941029528765,
+    "ci95_low": 0.07007062590284487,
+    "ci95_high": 0.09830339035456348,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.91875
+  },
+  "A2_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.056238519119160356,
+    "ci95_low": 0.029632832367744666,
+    "ci95_high": 0.08276329091325582,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.5875
+  },
+  "A2_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.03607537527785131,
+    "ci95_low": -0.04735330454855666,
+    "ci95_high": -0.02455519486963048,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.225
+  },
+  "A3_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.08278333998078977,
+    "ci95_low": 0.06958890776539274,
+    "ci95_high": 0.09612728431955068,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.94375
+  },
+  "A3_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.05508244880466249,
+    "ci95_low": 0.028672804071600593,
+    "ci95_high": 0.0810552357548808,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.56875
+  },
+  "A3_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.0372314455923492,
+    "ci95_low": -0.04723487277359899,
+    "ci95_high": -0.027591672284488996,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.13125
+  },
+  "T1_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.0525203457035508,
+    "ci95_low": 0.040485382740318474,
+    "ci95_high": 0.06541278547141614,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.9125
+  },
+  "T1_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.024819454527423512,
+    "ci95_low": -0.004410151018461165,
+    "ci95_high": 0.0534521553961055,
+    "bootstrap_probability_left_better": 0.9542,
+    "fraction_names_left_better": 0.53125
+  },
+  "T1_minus_P1": {
+    "n_names": 160,
+    "mean_difference": -0.06749443986958815,
+    "ci95_low": -0.08140559749739118,
+    "ci95_high": -0.053586448396748546,
+    "bootstrap_probability_left_better": 0.0,
+    "fraction_names_left_better": 0.15
+  },
+  "U2_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.16160915388332073,
+    "ci95_low": 0.13343548027421692,
+    "ci95_high": 0.19182315061118937,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.80625
+  },
+  "U2_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.13390826270719344,
+    "ci95_low": 0.1049521548540493,
+    "ci95_high": 0.16240170550069594,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.775
+  },
+  "U2_minus_P1": {
+    "n_names": 160,
+    "mean_difference": 0.041594368310181776,
+    "ci95_low": 0.020342784357461955,
+    "ci95_high": 0.06396187921544134,
+    "bootstrap_probability_left_better": 0.9998,
+    "fraction_names_left_better": 0.6375
+  },
+  "S1_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.1283249749091683,
+    "ci95_low": 0.10801466892306176,
+    "ci95_high": 0.1483358006070542,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.9125
+  },
+  "S1_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.10062408373304099,
+    "ci95_low": 0.07700313942101662,
+    "ci95_high": 0.12384853562908975,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.65
+  },
+  "S1_minus_P1": {
+    "n_names": 160,
+    "mean_difference": 0.008310189336029323,
+    "ci95_low": -0.003970424566413998,
+    "ci95_high": 0.02044199284999428,
+    "bootstrap_probability_left_better": 0.9084,
+    "fraction_names_left_better": 0.54375
+  },
+  "S2_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.13716624230212354,
+    "ci95_low": 0.11669560795191729,
+    "ci95_high": 0.1579610376799181,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.9
+  },
+  "S2_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.10946535112599624,
+    "ci95_low": 0.08728746257117423,
+    "ci95_high": 0.1322460752823793,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.70625
+  },
+  "S2_minus_P1": {
+    "n_names": 160,
+    "mean_difference": 0.017151456728984563,
+    "ci95_low": 0.007087473281396996,
+    "ci95_high": 0.0279669747588112,
+    "bootstrap_probability_left_better": 0.9998,
+    "fraction_names_left_better": 0.6125
+  },
+  "SND_minus_W1": {
+    "n_names": 160,
+    "mean_difference": 0.28921314764571127,
+    "ci95_low": 0.26002563928061617,
+    "ci95_high": 0.3193551744698438,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.9625
+  },
+  "SND_minus_R1": {
+    "n_names": 160,
+    "mean_difference": 0.2615122564695841,
+    "ci95_low": 0.23168230302271592,
+    "ci95_high": 0.2915573792165118,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.9375
+  },
+  "SND_minus_P1": {
+    "n_names": 160,
+    "mean_difference": 0.16919836207257233,
+    "ci95_low": 0.14438662106148012,
+    "ci95_high": 0.19368653127821675,
+    "bootstrap_probability_left_better": 1.0,
+    "fraction_names_left_better": 0.93125
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "status": "completed",
+  "created_at_epoch": 1791430593.250088,
+  "methods": [
+    "R1",
+    "T1",
+    "U2",
+    "S1",
+    "S2",
+    "SND"
+  ],
+  "source_paths": {
+    "R1": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\postmerge_study\\rule_merge\\clusters.csv",
+    "T1": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\extended_baselines\\threshold_merge\\clusters.csv",
+    "U2": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\extended_baselines\\specter2_hac\\clusters.csv",
+    "S1": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\extended_baselines\\pairwise_logistic\\clusters.csv",
+    "S2": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\extended_baselines\\pairwise_lgbm\\clusters.csv",
+    "SND": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\results\\extended_baselines\\official_snd\\clusters.csv"
+  },
+  "selected_names": [
+    "bing_wang",
+    "bo_li",
+    "bo_zhu",
+    "gerd_wagner",
+    "guangsheng_zhou",
+    "guogang_li",
+    "haichao_liu",
+    "hiroshi_miyamoto",
+    "jianhua_gao",
+    "jianzhou_wang",
+    "jie_guo",
+    "jifeng_zhang",
+    "jingwei_zhao",
+    "jun-jie_zhu",
+    "takaaki_tanaka",
+    "xiaowen_sun",
+    "xuejun_zhu",
+    "yanxia_zhao",
+    "yingqi_zhang",
+    "yongdong_zhang"
+  ],
+  "limit_names": 20,
+  "seed": 42,
+  "model": "llama3.2",
+  "backend": "ollama",
+  "max_pairs_per_name": 50,
+  "require_dual_signal": true,
+  "arms": {
+    "R1": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\R1.csv",
+      "records": 8836,
+      "candidate_pairs": 340,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\R1\\rule\\clusters.csv",
+        "elapsed_seconds": 4.338242769241333,
+        "clusters_before": 1404,
+        "clusters_after": 1112,
+        "merges": 292,
+        "rule_decisions": 340,
+        "decisions": 340
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\R1\\llm\\postmerge.csv",
+        "elapsed_seconds": 147.8206033706665,
+        "clusters_before": 1404,
+        "clusters_after": 1404,
+        "merges": 0,
+        "llm_calls": 340,
+        "decisions": 340
+      }
+    },
+    "T1": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\T1.csv",
+      "records": 8836,
+      "candidate_pairs": 779,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\T1\\rule\\clusters.csv",
+        "elapsed_seconds": 5.844708442687988,
+        "clusters_before": 1963,
+        "clusters_after": 1335,
+        "merges": 628,
+        "rule_decisions": 779,
+        "decisions": 779
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\T1\\llm\\postmerge.csv",
+        "elapsed_seconds": 340.85346937179565,
+        "clusters_before": 1963,
+        "clusters_after": 1963,
+        "merges": 0,
+        "llm_calls": 779,
+        "decisions": 779
+      }
+    },
+    "U2": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\U2.csv",
+      "records": 8836,
+      "candidate_pairs": 486,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\U2\\rule\\clusters.csv",
+        "elapsed_seconds": 5.102667570114136,
+        "clusters_before": 434,
+        "clusters_after": 189,
+        "merges": 245,
+        "rule_decisions": 486,
+        "decisions": 486
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\U2\\llm\\postmerge.csv",
+        "elapsed_seconds": 208.48905181884766,
+        "clusters_before": 434,
+        "clusters_after": 434,
+        "merges": 0,
+        "llm_calls": 486,
+        "decisions": 486
+      }
+    },
+    "S1": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\S1.csv",
+      "records": 8836,
+      "candidate_pairs": 448,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S1\\rule\\clusters.csv",
+        "elapsed_seconds": 4.968752384185791,
+        "clusters_before": 1535,
+        "clusters_after": 1172,
+        "merges": 363,
+        "rule_decisions": 448,
+        "decisions": 448
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S1\\llm\\postmerge.csv",
+        "elapsed_seconds": 195.76327204704285,
+        "clusters_before": 1535,
+        "clusters_after": 1535,
+        "merges": 0,
+        "llm_calls": 448,
+        "decisions": 448
+      }
+    },
+    "S2": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\S2.csv",
+      "records": 8836,
+      "candidate_pairs": 408,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S2\\rule\\clusters.csv",
+        "elapsed_seconds": 5.200994253158569,
+        "clusters_before": 1496,
+        "clusters_after": 1165,
+        "merges": 331,
+        "rule_decisions": 408,
+        "decisions": 408
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S2\\llm\\postmerge.csv",
+        "elapsed_seconds": 184.60509729385376,
+        "clusters_before": 1496,
+        "clusters_after": 1496,
+        "merges": 0,
+        "llm_calls": 408,
+        "decisions": 408
+      }
+    },
+    "SND": {
+      "input": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\SND.csv",
+      "records": 8836,
+      "candidate_pairs": 273,
+      "rule": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\SND\\rule\\clusters.csv",
+        "elapsed_seconds": 3.7552366256713867,
+        "clusters_before": 366,
+        "clusters_after": 224,
+        "merges": 142,
+        "rule_decisions": 273,
+        "decisions": 273
+      },
+      "llm": {
+        "status": "completed",
+        "output": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\SND\\llm\\postmerge.csv",
+        "elapsed_seconds": 126.35804271697998,
+        "clusters_before": 366,
+        "clusters_after": 366,
+        "merges": 0,
+        "llm_calls": 273,
+        "decisions": 273
+      }
+    }
+  },
+  "llm_merges_total": 0,
+  "warnings": [
+    "The LLM accepted no candidate pairs. Treat this as degenerate all-NO behavior and inspect the model/prompt before scaling up."
+  ],
+  "completed_at_epoch": 1791431891.7139661,
+  "evaluation_dir": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\evaluation"
+}

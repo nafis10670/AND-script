@@ -1,0 +1,288 @@
+[
+  {
+    "id": "W0",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\wu_metadata\\wu_graph.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 9217,
+    "micro": {
+      "precision": 0.3851213422950784,
+      "recall": 0.7884584555849249,
+      "f1": 0.5174802417480241
+    },
+    "macro": {
+      "precision": 0.6196344494098283,
+      "recall": 0.7572183759200196,
+      "f1": 0.6415892423256199
+    },
+    "macro_f1_ci": [
+      0.610632883083399,
+      0.6715181016553399
+    ]
+  },
+  {
+    "id": "W1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\wu_citations\\wu_graph.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 16511,
+    "micro": {
+      "precision": 0.7965895180728434,
+      "recall": 0.5244942791847326,
+      "f1": 0.6325210345551886
+    },
+    "macro": {
+      "precision": 0.8505507160657142,
+      "recall": 0.49882374440008614,
+      "f1": 0.5958667600413958
+    },
+    "macro_f1_ci": [
+      0.5682166647598506,
+      0.6229200967314511
+    ]
+  },
+  {
+    "id": "R1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\rule_merge\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 11618,
+    "micro": {
+      "precision": 0.4579466803348102,
+      "recall": 0.7673623667659591,
+      "f1": 0.5735876174354796
+    },
+    "macro": {
+      "precision": 0.5804291765804319,
+      "recall": 0.764156348084265,
+      "f1": 0.6235676512175232
+    },
+    "macro_f1_ci": [
+      0.5943389811394292,
+      0.653011389819517
+    ]
+  },
+  {
+    "id": "P0",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\llm_on_metadata\\postmerge.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 7035,
+    "micro": {
+      "precision": 0.3883306353425181,
+      "recall": 0.8568861820594935,
+      "f1": 0.5344533591983436
+    },
+    "macro": {
+      "precision": 0.6023819043379384,
+      "recall": 0.836101842676193,
+      "f1": 0.6671406853904243
+    },
+    "macro_f1_ci": [
+      0.6339905244148996,
+      0.6988075978918079
+    ]
+  },
+  {
+    "id": "P1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\llm_llama33_dual_p50\\postmerge.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 12987,
+    "micro": {
+      "precision": 0.7719911511987113,
+      "recall": 0.673595240669423,
+      "f1": 0.7194444665660575
+    },
+    "macro": {
+      "precision": 0.8119174307156509,
+      "recall": 0.6722771090727556,
+      "f1": 0.715881545614535
+    },
+    "macro_f1_ci": [
+      0.6921536293602246,
+      0.7391988195706375
+    ]
+  },
+  {
+    "id": "A1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\abl_no_dual\\postmerge.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 12871,
+    "micro": {
+      "precision": 0.7684313478974693,
+      "recall": 0.6779047257774082,
+      "f1": 0.7203349922008467
+    },
+    "macro": {
+      "precision": 0.8079851715069306,
+      "recall": 0.6802881801637899,
+      "f1": 0.7185800659721309
+    },
+    "macro_f1_ci": [
+      0.6947391944364332,
+      0.7421616022134557
+    ]
+  },
+  {
+    "id": "A2",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\abl_mistral_dual_p50\\postmerge.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 13755,
+    "micro": {
+      "precision": 0.7672024948055193,
+      "recall": 0.6389874772118063,
+      "f1": 0.6972497264549438
+    },
+    "macro": {
+      "precision": 0.8176033186171054,
+      "recall": 0.6229310276813039,
+      "f1": 0.6798061703366836
+    },
+    "macro_f1_ci": [
+      0.6545379185704661,
+      0.7039051946939193
+    ]
+  },
+  {
+    "id": "A3",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\postmerge_study\\abl_llama33_dual_p20\\postmerge.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 14713,
+    "micro": {
+      "precision": 0.7811488875170401,
+      "recall": 0.6159203727384233,
+      "f1": 0.6887640114216285
+    },
+    "macro": {
+      "precision": 0.8292639484981805,
+      "recall": 0.6104327132185612,
+      "f1": 0.6786501000221856
+    },
+    "macro_f1_ci": [
+      0.6539802997279205,
+      0.7034173296603595
+    ]
+  },
+  {
+    "id": "T1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\extended_baselines\\threshold_merge\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 15712,
+    "micro": {
+      "precision": 0.7951370153985595,
+      "recall": 0.5748102847918398,
+      "f1": 0.667256228332662
+    },
+    "macro": {
+      "precision": 0.8434343929129285,
+      "recall": 0.5630182342623766,
+      "f1": 0.6483871057449468
+    },
+    "macro_f1_ci": [
+      0.6228399987863353,
+      0.6735786078135576
+    ]
+  },
+  {
+    "id": "U2",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\extended_baselines\\specter2_hac\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 3675,
+    "micro": {
+      "precision": 0.7867368824785138,
+      "recall": 0.7264852869355145,
+      "f1": 0.7554115732146326
+    },
+    "macro": {
+      "precision": 0.7973395322059403,
+      "recall": 0.7539167246399501,
+      "f1": 0.7574759139247167
+    },
+    "macro_f1_ci": [
+      0.733614509574963,
+      0.7812021006655296
+    ]
+  },
+  {
+    "id": "S1",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\extended_baselines\\pairwise_logistic\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 12719,
+    "micro": {
+      "precision": 0.7608475747961584,
+      "recall": 0.6808765112906413,
+      "f1": 0.7186440836363533
+    },
+    "macro": {
+      "precision": 0.7838077345089518,
+      "recall": 0.7126125199008628,
+      "f1": 0.7241917349505642
+    },
+    "macro_f1_ci": [
+      0.70165978900757,
+      0.7463340236088393
+    ]
+  },
+  {
+    "id": "S2",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\extended_baselines\\pairwise_lgbm\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 12388,
+    "micro": {
+      "precision": 0.7308458006332791,
+      "recall": 0.7240044495229858,
+      "f1": 0.7274090395445837
+    },
+    "macro": {
+      "precision": 0.7882553240841591,
+      "recall": 0.7245675493446884,
+      "f1": 0.7330330023435195
+    },
+    "macro_f1_ci": [
+      0.7097454083222495,
+      0.7559087569130227
+    ]
+  },
+  {
+    "id": "SND",
+    "file": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\results\\extended_baselines\\official_snd\\clusters.csv",
+    "records": 74117,
+    "names": 160,
+    "true_authors": 2595,
+    "pred_clusters": 2777,
+    "micro": {
+      "precision": 0.8444173029552434,
+      "recall": 0.9483661004880122,
+      "f1": 0.8933781328521939
+    },
+    "macro": {
+      "precision": 0.8481829244325375,
+      "recall": 0.9527054711254344,
+      "f1": 0.8850799076871072
+    },
+    "macro_f1_ci": [
+      0.8665496077118336,
+      0.9026862860582572
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+atomic_name,mode,model,num_records,num_pairs_considered,num_yes_edges,num_clusters,num_llm_calls,llm_latency_sec,wall_time_sec,output
+Y Zhang,ollama-llm,ollama:mistral,500,50000,2111,102,50000,4081.663957,4119.468664,replica_y_zhang_500_records.csv

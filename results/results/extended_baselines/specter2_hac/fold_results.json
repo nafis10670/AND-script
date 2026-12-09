@@ -1,0 +1,582 @@
+[
+  {
+    "fold": 0,
+    "test_names": [
+      "akihiro_matsumoto",
+      "daniel_huber",
+      "feng_cao",
+      "fuhai_li",
+      "guogang_li",
+      "gurpreet_kaur",
+      "hiroshi_furukawa",
+      "honghai_liu",
+      "jianhua_gao",
+      "jie_guo",
+      "jie_lu",
+      "jingya_li",
+      "jingyang_wang",
+      "jingyun_wang",
+      "kenichi_kato",
+      "liang_gao",
+      "min_dong",
+      "min_gu",
+      "qiming_li",
+      "roberto_chiesa",
+      "rui_zhang",
+      "xiangping_zhang",
+      "xiaohua_hu",
+      "xiaolin_li",
+      "xiaowen_sun",
+      "xiujuan_zhang",
+      "xueliang_li",
+      "yahong_zhang",
+      "ye_wang",
+      "yi_wang",
+      "yingqi_zhang",
+      "yongdong_zhang"
+    ],
+    "threshold": 0.15,
+    "selection_history": [
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.020329664397299503
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.24345363199712935
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.7583419299407185
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5934731193881105
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.4317766848564719
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.85,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.9,
+        "macro_f1": 0.4317677070825384
+      },
+      {
+        "threshold": 0.95,
+        "macro_f1": 0.4317677070825384
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "test_names": [
+      "aimin_zhou",
+      "dongxiao_wang",
+      "haichao_liu",
+      "hao_du",
+      "hideaki_miyake",
+      "hua_cui",
+      "jan_klein",
+      "jian_ji",
+      "jianguo_he",
+      "jianhua_qin",
+      "jingxia_li",
+      "jiying_zhang",
+      "ke_tang",
+      "kenji_harada",
+      "li_chen",
+      "meng_wei",
+      "qiang_yu",
+      "qin_zhang",
+      "shihua_huang",
+      "takaaki_tanaka",
+      "wenquan_wang",
+      "xianhong_wang",
+      "xiaofan_wang",
+      "xinjie_zhao",
+      "xiying_zhang",
+      "xuefeng_chen",
+      "yadong_huang",
+      "yao_he",
+      "ye_yuan",
+      "ying_wu",
+      "yongkun_li",
+      "zhenjun_yang"
+    ],
+    "threshold": 0.15,
+    "selection_history": [
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.020357625357412434
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.24474355962572797
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.7527331394453695
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5957273387640639
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.4299643007424363
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.85,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.9,
+        "macro_f1": 0.42995532296850286
+      },
+      {
+        "threshold": 0.95,
+        "macro_f1": 0.42995532296850286
+      }
+    ]
+  },
+  {
+    "fold": 2,
+    "test_names": [
+      "akira_yamada",
+      "atsushi_kubo",
+      "bin_yu",
+      "bo_zhu",
+      "feng_qiu",
+      "gang_xie",
+      "guanhua_du",
+      "haiyan_du",
+      "hiroshi_miyamoto",
+      "hongwei_bai",
+      "hongxia_ma",
+      "jianguo_tian",
+      "jianping_lei",
+      "jianzhong_zhu",
+      "jie_du",
+      "jingbo_zhao",
+      "jingwei_zhao",
+      "jiyan_liu",
+      "kentaro_shimizu",
+      "sang-heon_lee",
+      "shaowu_zhang",
+      "shulin_chen",
+      "tao_yang",
+      "toshio_sakurai",
+      "wei_ke",
+      "wen_qin",
+      "xiao-dong_luo",
+      "xinhua_zhu",
+      "xuejun_jiang",
+      "xuejun_zhu",
+      "yong_shi",
+      "zhiqiang_cai"
+    ],
+    "threshold": 0.15,
+    "selection_history": [
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.020494930104393225
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.25264126164852785
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.7609594320702466
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5973963634880073
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.85,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.9,
+        "macro_f1": 0.42913389887945624
+      },
+      {
+        "threshold": 0.95,
+        "macro_f1": 0.42913389887945624
+      }
+    ]
+  },
+  {
+    "fold": 3,
+    "test_names": [
+      "aimin_li",
+      "bing_wang",
+      "bo_li",
+      "chunjiang_zhao",
+      "feng_chen",
+      "haifeng_wang",
+      "heping_xie",
+      "hong_wan",
+      "hongming_xu",
+      "jianzhou_wang",
+      "jong-seok_lee",
+      "klaus_jung",
+      "liping_zhao",
+      "liqun_ma",
+      "liuqin_chen",
+      "lixin_cao",
+      "peter_neuhaus",
+      "rong_yan",
+      "sang-wook_park",
+      "seiji_kondo",
+      "shaojin_wang",
+      "shaoping_nie",
+      "shuqi_wang",
+      "tadashi_kondo",
+      "teng_wang",
+      "xiaofeng_xie",
+      "xiaogang_wang",
+      "xiaowen_li",
+      "xin_li",
+      "yanxia_zhao",
+      "yi_jin",
+      "yong_cao"
+    ],
+    "threshold": 0.15,
+    "selection_history": [
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.019749163764081777
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.24707636314653442
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.764278458638967
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.6098006479113005
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.4371496396060096
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.85,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.9,
+        "macro_f1": 0.4371406618320761
+      },
+      {
+        "threshold": 0.95,
+        "macro_f1": 0.4371406618320761
+      }
+    ]
+  },
+  {
+    "fold": 4,
+    "test_names": [
+      "changqing_xu",
+      "chao_zhang",
+      "chengliang_zhang",
+      "cuiling_li",
+      "dongqing_wu",
+      "gerd_wagner",
+      "guangsheng_zhou",
+      "guoan_li",
+      "hyung-jin_kim",
+      "ji-guang_li",
+      "ji-jun_zou",
+      "jia_zhou",
+      "jianming_xu",
+      "jifeng_zhang",
+      "jingshan_li",
+      "jun-jie_zhu",
+      "junfeng_ji",
+      "kenji_shimada",
+      "lin_ding",
+      "mathias_herrmann",
+      "pengcheng_zhu",
+      "ping_sun",
+      "takashi_nakamura",
+      "ulrike_schmidt",
+      "wei_chen",
+      "xiang_gao",
+      "xiaojie_xu",
+      "xingyu_zhang",
+      "xiu-li_wang",
+      "yi_ding",
+      "yongfeng_liu",
+      "young-sik_kim"
+    ],
+    "threshold": 0.15,
+    "selection_history": [
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.020296239175287195
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.2363945073469148
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.7510666095282819
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5955800866862208
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.43045957200954754
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.85,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.9,
+        "macro_f1": 0.4304505942356141
+      },
+      {
+        "threshold": 0.95,
+        "macro_f1": 0.4304505942356141
+      }
+    ]
+  }
+]

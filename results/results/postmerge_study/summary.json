@@ -1,0 +1,90 @@
+[
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\wu_metadata\\wu_graph.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 9217,
+    "precision": 0.3851,
+    "recall": 0.7885,
+    "f1": 0.5175,
+    "id": "W0",
+    "method": "Wu metadata-only"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\wu_citations\\wu_graph.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 16511,
+    "precision": 0.7966,
+    "recall": 0.5245,
+    "f1": 0.6325,
+    "id": "W1",
+    "method": "Wu + citations"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\rule_merge\\clusters.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 11618,
+    "precision": 0.4579,
+    "recall": 0.7674,
+    "f1": 0.5736,
+    "id": "R1",
+    "method": "Rule merge on W1 (dual, max50)"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\llm_on_metadata\\postmerge.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 7035,
+    "precision": 0.3883,
+    "recall": 0.8569,
+    "f1": 0.5345,
+    "id": "P0",
+    "method": "LLM on W0 (llama3.3, dual, max50)"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\llm_llama33_dual_p50\\postmerge.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 12987,
+    "precision": 0.772,
+    "recall": 0.6736,
+    "f1": 0.7194,
+    "id": "P1",
+    "method": "LLM on W1 (llama3.3, dual, max50)"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\abl_no_dual\\postmerge.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 12871,
+    "precision": 0.7684,
+    "recall": 0.6779,
+    "f1": 0.7203,
+    "id": "A1",
+    "method": "Ablation no dual (llama3.3, max50)"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\abl_mistral_dual_p50\\postmerge.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 13755,
+    "precision": 0.7672,
+    "recall": 0.639,
+    "f1": 0.6972,
+    "id": "A2",
+    "method": "Ablation model (mistral, dual, max50)"
+  },
+  {
+    "file": "C:\\Users\\Raiyan Abdul Baten\\Dropbox\\py_virtual_env_dec20\\ishfat_author_disam\\vnew\\postmerge_study_code_2026-09-01\\results\\postmerge_study\\abl_llama33_dual_p20\\postmerge.csv",
+    "records": 74117,
+    "true_authors": 2595,
+    "pred_clusters": 14713,
+    "precision": 0.7811,
+    "recall": 0.6159,
+    "f1": 0.6888,
+    "id": "A3",
+    "method": "Ablation pair cap (llama3.3, dual, max20)"
+  }
+]

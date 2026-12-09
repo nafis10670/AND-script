@@ -1,0 +1,103 @@
+[
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\wu_metadata\\wu_graph.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 161,
+    "precision": 0.9149,
+    "recall": 0.6844,
+    "f1": 0.783,
+    "id": "W0",
+    "method": "Wu metadata-only"
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\wu_citations\\wu_graph.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 267,
+    "precision": 0.9987,
+    "recall": 0.5543,
+    "f1": 0.713,
+    "id": "W1",
+    "method": "Wu + citations"
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\rule_merge\\clusters.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 177,
+    "precision": 0.8357,
+    "recall": 0.6972,
+    "f1": 0.7602,
+    "id": "R1",
+    "method": "Rule merge on W1 (dual, max50)",
+    "rule_decisions": 122,
+    "merges": 90,
+    "decisions": 122
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\llm_on_metadata\\postmerge.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 161,
+    "precision": 0.9149,
+    "recall": 0.6844,
+    "f1": 0.783,
+    "id": "P0",
+    "method": "LLM on W0 (llama3.2, dual, max50)",
+    "llm_calls": 113,
+    "decisions": 113
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\llm_llama33_dual_p50\\postmerge.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 267,
+    "precision": 0.9987,
+    "recall": 0.5543,
+    "f1": 0.713,
+    "id": "P1",
+    "method": "LLM on W1 (llama3.2, dual, max50)",
+    "llm_calls": 122,
+    "decisions": 122
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\abl_no_dual\\postmerge.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 267,
+    "precision": 0.9987,
+    "recall": 0.5543,
+    "f1": 0.713,
+    "id": "A1",
+    "method": "Ablation no dual (llama3.2, max50)",
+    "llm_calls": 150,
+    "decisions": 150
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\abl_mistral_dual_p50\\postmerge.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 204,
+    "precision": 0.9981,
+    "recall": 0.6541,
+    "f1": 0.7903,
+    "id": "A2",
+    "method": "Ablation model (mistral, dual, max50)",
+    "llm_calls": 122,
+    "decisions": 122
+  },
+  {
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\postmerge_study_smoke\\abl_llama33_dual_p20\\postmerge.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 267,
+    "precision": 0.9987,
+    "recall": 0.5543,
+    "f1": 0.713,
+    "id": "A3",
+    "method": "Ablation pair cap (llama3.2, dual, max20)",
+    "llm_calls": 60,
+    "decisions": 60
+  }
+]

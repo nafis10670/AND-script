@@ -1,0 +1,12 @@
+Selective Large Language Model Judgment for Author Name Disambiguation
+
+Ishfat Abrar Islam; Ken Christensen
+University of South Florida
+
+Abstract
+
+Author name disambiguation (AND) is the task of deciding which papers belong to the same real person when many researchers share a name. Graph clustering methods often leave one person split across multiple clusters. This project studies whether a large language model (LLM) can improve AND by acting as a selective post-merge judge: after an initial clustering, the model reviews only high-signal candidate cluster pairs and merges them when it decides they refer to the same person.
+
+Using the WhoIsWho na-v3 training set (160 ambiguous names; 74,117 paper-author records), we compare a citation-augmented Wu graph baseline with rule-based merging, a tuned score-threshold judge, SPECTER2 embedding clustering, supervised pairwise classifiers (logistic regression and LightGBM), the official SND pipeline, and selective LLM post-merging with Llama 3.3. Evaluation uses official WhoIsWho pairwise precision, recall, and F1, reported as per-name macro averages with bootstrap confidence intervals.
+
+Selective LLM judgment substantially improves the Wu graph: macro F1 rises from 0.596 to 0.716 and significantly outperforms both a naive rule merge (0.624) and a tuned threshold judge (0.648) on the same candidate pairs. Thus the gain comes from LLM judgment, not from simply seeing more pairs. Stronger classical systems remain competitive or superior: SPECTER2 reaches 0.758, LightGBM 0.733, and SND 0.885. The contribution is therefore not that LLMs are universally best, but that zero-shot selective LLM judgment is a practical way to improve deployable graph-based AND without task-specific supervised training.

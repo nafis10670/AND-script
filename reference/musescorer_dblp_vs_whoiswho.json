@@ -1,0 +1,128 @@
+{
+  "summary": {
+    "dblp_f1": 0.5179,
+    "whoiswho_f1": 0.3621,
+    "gap": 0.1558,
+    "main_reasons": [
+      "DBLP experiments use one atomic name (Y Zhang) with display-name author strings; name gating helps.",
+      "WhoIsWho author labels are opaque IDs \u2014 name-based gating is disabled in whoiswho_mode.",
+      "DBLP coauthors come from shared publication keys; WhoIsWho relies on parsed coauthor strings.",
+      "WhoIsWho homonyms span unrelated fields (e.g. aimin_li: botany vs neurosurgery vs engineering).",
+      "Wu/post-merge use global graph structure; MuseScorer clusters papers sequentially (errors propagate)."
+    ]
+  },
+  "per_name_whoiswho": [
+    {
+      "atomic_name": "aimin_li",
+      "records": 549,
+      "true_authors": 12,
+      "pred_clusters": 12,
+      "over_split_ratio": 1.0,
+      "f1": 0.4299,
+      "precision": 0.3504,
+      "recall": 0.5561
+    },
+    {
+      "atomic_name": "aimin_zhou",
+      "records": 194,
+      "true_authors": 9,
+      "pred_clusters": 13,
+      "over_split_ratio": 1.44,
+      "f1": 0.4754,
+      "precision": 0.4251,
+      "recall": 0.5393
+    },
+    {
+      "atomic_name": "akihiro_matsumoto",
+      "records": 414,
+      "true_authors": 12,
+      "pred_clusters": 17,
+      "over_split_ratio": 1.42,
+      "f1": 0.7707,
+      "precision": 0.8245,
+      "recall": 0.7235
+    }
+  ],
+  "data_characteristics": {
+    "dblp_y_zhang_input": {
+      "records": 200,
+      "unique_keys": 199,
+      "avg_authors_per_key": 1.01,
+      "keys_with_multiple_authors": 1
+    },
+    "whoiswho_3name": {
+      "records": 1157,
+      "true_authors": 33,
+      "avg_coauthors": 5.5,
+      "pct_with_keywords": 0.644,
+      "pct_with_institution": 0.399,
+      "ambiguous_coauthor_names": 21,
+      "total_unique_coauthor_strings": 2235
+    },
+    "whoiswho_per_name": [
+      {
+        "atomic_name": "aimin_li",
+        "records": 549,
+        "true_authors": 12,
+        "avg_coauthors": 5.02,
+        "pct_with_keywords": 0.78,
+        "pct_with_institution": 0.452,
+        "ambiguous_coauthor_names": 7,
+        "total_unique_coauthor_strings": 1018
+      },
+      {
+        "atomic_name": "aimin_zhou",
+        "records": 194,
+        "true_authors": 9,
+        "avg_coauthors": 4.22,
+        "pct_with_keywords": 0.608,
+        "pct_with_institution": 0.5,
+        "ambiguous_coauthor_names": 5,
+        "total_unique_coauthor_strings": 411
+      },
+      {
+        "atomic_name": "akihiro_matsumoto",
+        "records": 414,
+        "true_authors": 12,
+        "avg_coauthors": 6.72,
+        "pct_with_keywords": 0.481,
+        "pct_with_institution": 0.283,
+        "ambiguous_coauthor_names": 6,
+        "total_unique_coauthor_strings": 810
+      }
+    ]
+  },
+  "dblp_y_zhang": {
+    "file": "y_zhang_improved_k15.csv",
+    "records": 200,
+    "true_authors": 114,
+    "pred_clusters": 149,
+    "singleton_clusters": 116,
+    "avg_cluster_size": 1.34,
+    "precision": 0.9592,
+    "recall": 0.3547,
+    "f1": 0.5179
+  },
+  "dblp_y_zhang_faiss": {
+    "file": "y_zhang_improved_faiss_k15.csv",
+    "records": 200,
+    "true_authors": 114,
+    "pred_clusters": 166,
+    "singleton_clusters": 152,
+    "avg_cluster_size": 1.2,
+    "precision": 0.0392,
+    "recall": 0.0151,
+    "f1": 0.0218
+  },
+  "whoiswho_smoke": {
+    "file": "results/smoke_musescorer/mistral/musescorer\\_combined_tmp.csv",
+    "records": 1157,
+    "true_authors": 33,
+    "pred_clusters": 17,
+    "singleton_clusters": 0,
+    "avg_cluster_size": 68.06,
+    "precision": 0.2612,
+    "recall": 0.59,
+    "f1": 0.3621
+  }
+}

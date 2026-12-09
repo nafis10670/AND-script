@@ -1,0 +1,80 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+WhoIsWho/file.log
+WhoIsWho/whoiswho.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.pem
+
+# Huge raw corpora (download separately; GitHub 100 MB file cap)
+DBLP-Citation-network-V18.jsonl
+DBLP-Citation-network-V18.zip
+dblp_data/
+v3/train_pub.json
+v3/train_pub.json.subset.bak
+v3/train_author.json.subset.bak
+*.pkl
+!v3/whoiswho_citations.pkl
+!v3/whoiswho_citations_smoke.pkl
+
+# Duplicate / oversized cluster dumps at repo root (canonical copies live under results/)
+whoiswho_after_llm*.csv
+whoiswho_wu_*.csv
+wu_clusters*.csv
+wu_real_output.csv
+wu_test_output.csv
+y_zhang*.csv
+Y_Zhang*
+replica_y_zhang_500_records.csv
+_test_split_out.csv
+mixed_dataset.csv
+mixed_musescorer_clusters.csv
+
+# Model caches and embeddings
+*.npy
+results/**/cache/
+**/specter2_embeddings.npy
+**/pytorch_adapter.bin
+
+# Local smoke / incomplete eval trees (canonical run is results/results/)
+results/*smoke*/
+results/musescorer_whoiswho_test*/
+results/musescorer_whoiswho_final/
+results/smoke/
+results/smoke_test/
+results/available_full_analysis/
+results/reference_full_evaluation/
+results/extended_baselines/
+results/extended_baselines_smoke/
+results/llm_on_baselines_medium/
+results/llm_on_baselines_smoke3/
+
+# Duplicate handoff zips and verify trees (same code + 169 MB data copies)
+handoff/
+databases/
+checkpoints/
+exports/
+
+# Copyrighted full-text dump of Wu, Wang & Evans (2019)
+research_paper.md
+
+# Personal / symposium admin
+reu_symposium/Form_Submission_Confirmation.pdf
+reu_symposium/__pycache__/
+reu_symposium/One_Slide_Research_Preview_new.pptx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

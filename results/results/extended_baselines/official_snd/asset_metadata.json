@@ -1,0 +1,6 @@
+{
+  "raw_root": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\WhoIsWho\\whoiswho\\dataset\\data\\v3\\SND",
+  "processed_root": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\WhoIsWho\\whoiswho\\dataset\\data\\v3\\SND\\processed_data",
+  "saved_embeddings": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\WhoIsWho\\whoiswho\\saved\\snd-embs",
+  "train_only": true
+}

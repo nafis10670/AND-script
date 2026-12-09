@@ -1,0 +1,5 @@
+atomic_name,mode,llm_model,comparison_k,embedding_model,num_records,num_clusters,wall_time_sec,output
+Y Zhang,musescorer-baseline,mistral,5,all-mpnet-base-v2,57097,29777,60363.914424,y_zhang_baseline_clusters.csv
+Y Zhang,ollama-llm,ollama:mistral,57092,10000,17,57075,10000,932.171271,968.803417,replica_y_zhang_ollama_clusters.csv
+Y Zhang,ollama-llm,ollama:mistral,57092,10000,18,57074,2500,354.268854,401.741755,replica_y_zhang_ollama_clusters.csv
+Y Zhang,ollama-llm,ollama:mistral,57092,10000,19,57073,1200,156.186731,198.056872,replica_y_zhang_ollama_clusters.csv

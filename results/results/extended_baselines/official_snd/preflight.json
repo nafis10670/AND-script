@@ -1,0 +1,8 @@
+{
+  "toolkit": "D:\\ishfat_author_disam\\extended_9_24\\extended_and_baselines_code_2026-09-24\\WhoIsWho",
+  "toolkit_present": true,
+  "missing_dependencies": [],
+  "train_author": true,
+  "train_pub": true,
+  "isolated_environment_required": true
+}

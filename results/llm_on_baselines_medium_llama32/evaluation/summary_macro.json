@@ -1,0 +1,488 @@
+[
+  {
+    "id": "R1",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\R1.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1404,
+    "micro": {
+      "precision": 0.4479376945247219,
+      "recall": 0.7262393626498562,
+      "f1": 0.5541072086032294
+    },
+    "macro": {
+      "precision": 0.5869733016965282,
+      "recall": 0.7310770272072757,
+      "f1": 0.618277967222773
+    },
+    "macro_f1_ci": [
+      0.5297412296609424,
+      0.7057862013868614
+    ],
+    "metrics": {
+      "precision": 0.5869733016965282,
+      "recall": 0.7310770272072757,
+      "f1": 0.618277967222773
+    }
+  },
+  {
+    "id": "T1",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\T1.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1963,
+    "micro": {
+      "precision": 0.6920983416484134,
+      "recall": 0.5140502108380068,
+      "f1": 0.5899328034040108
+    },
+    "macro": {
+      "precision": 0.800025856362274,
+      "recall": 0.46712493906702823,
+      "f1": 0.5611970909969884
+    },
+    "macro_f1_ci": [
+      0.49538861872608797,
+      0.6273328248258803
+    ],
+    "metrics": {
+      "precision": 0.800025856362274,
+      "recall": 0.46712493906702823,
+      "f1": 0.5611970909969884
+    }
+  },
+  {
+    "id": "U2",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\U2.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 434,
+    "micro": {
+      "precision": 0.7322820154477016,
+      "recall": 0.8102224616716017,
+      "f1": 0.7692831314200324
+    },
+    "macro": {
+      "precision": 0.7904093559091889,
+      "recall": 0.7835474815363528,
+      "f1": 0.7726838516120664
+    },
+    "macro_f1_ci": [
+      0.7055573662344246,
+      0.837623357904133
+    ],
+    "metrics": {
+      "precision": 0.7904093559091889,
+      "recall": 0.7835474815363528,
+      "f1": 0.7726838516120664
+    }
+  },
+  {
+    "id": "S1",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\S1.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1535,
+    "micro": {
+      "precision": 0.670719213749187,
+      "recall": 0.6693449174041047,
+      "f1": 0.6700313608751318
+    },
+    "macro": {
+      "precision": 0.7496142634944271,
+      "recall": 0.6839756562335784,
+      "f1": 0.6909937354024139
+    },
+    "macro_f1_ci": [
+      0.6226797235205113,
+      0.7567914480524854
+    ],
+    "metrics": {
+      "precision": 0.7496142634944271,
+      "recall": 0.6839756562335784,
+      "f1": 0.6909937354024139
+    }
+  },
+  {
+    "id": "S2",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\S2.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1496,
+    "micro": {
+      "precision": 0.6862240891548756,
+      "recall": 0.6951015161670754,
+      "f1": 0.6906342761824779
+    },
+    "macro": {
+      "precision": 0.76392526283045,
+      "recall": 0.691247720303463,
+      "f1": 0.7028951325893021
+    },
+    "macro_f1_ci": [
+      0.6336025425368512,
+      0.7697505673549787
+    ],
+    "metrics": {
+      "precision": 0.76392526283045,
+      "recall": 0.691247720303463,
+      "f1": 0.7028951325893021
+    }
+  },
+  {
+    "id": "SND",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\inputs\\SND.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 366,
+    "micro": {
+      "precision": 0.7477499063515579,
+      "recall": 0.9399641957187582,
+      "f1": 0.8329113781301276
+    },
+    "macro": {
+      "precision": 0.8411407680200298,
+      "recall": 0.9223108970125014,
+      "f1": 0.8615987641073388
+    },
+    "macro_f1_ci": [
+      0.8091267198342813,
+      0.909538468795972
+    ],
+    "metrics": {
+      "precision": 0.8411407680200298,
+      "recall": 0.9223108970125014,
+      "f1": 0.8615987641073388
+    }
+  },
+  {
+    "id": "R1L",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\R1\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1404,
+    "micro": {
+      "precision": 0.4479376945247219,
+      "recall": 0.7262393626498562,
+      "f1": 0.5541072086032294
+    },
+    "macro": {
+      "precision": 0.5869733016965282,
+      "recall": 0.7310770272072757,
+      "f1": 0.618277967222773
+    },
+    "macro_f1_ci": [
+      0.5297412296609424,
+      0.7057862013868614
+    ],
+    "metrics": {
+      "precision": 0.5869733016965282,
+      "recall": 0.7310770272072757,
+      "f1": 0.618277967222773
+    }
+  },
+  {
+    "id": "R1R",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\R1\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1112,
+    "micro": {
+      "precision": 0.309010117432523,
+      "recall": 0.8353193962481864,
+      "f1": 0.45113254817324844
+    },
+    "macro": {
+      "precision": 0.4960875957962248,
+      "recall": 0.8004219651751013,
+      "f1": 0.5694741115654728
+    },
+    "macro_f1_ci": [
+      0.46030929155432276,
+      0.6778282781053449
+    ],
+    "metrics": {
+      "precision": 0.4960875957962248,
+      "recall": 0.8004219651751013,
+      "f1": 0.5694741115654728
+    }
+  },
+  {
+    "id": "T1L",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\T1\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1963,
+    "micro": {
+      "precision": 0.6920983416484134,
+      "recall": 0.5140502108380068,
+      "f1": 0.5899328034040108
+    },
+    "macro": {
+      "precision": 0.800025856362274,
+      "recall": 0.46712493906702823,
+      "f1": 0.5611970909969884
+    },
+    "macro_f1_ci": [
+      0.49538861872608797,
+      0.6273328248258803
+    ],
+    "metrics": {
+      "precision": 0.800025856362274,
+      "recall": 0.46712493906702823,
+      "f1": 0.5611970909969884
+    }
+  },
+  {
+    "id": "T1R",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\T1\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1335,
+    "micro": {
+      "precision": 0.44564916484225875,
+      "recall": 0.7819353826052281,
+      "f1": 0.5677309166903448
+    },
+    "macro": {
+      "precision": 0.5780937977233752,
+      "recall": 0.7614992394836693,
+      "f1": 0.6262794603847668
+    },
+    "macro_f1_ci": [
+      0.5326207607961838,
+      0.7160159509125494
+    ],
+    "metrics": {
+      "precision": 0.5780937977233752,
+      "recall": 0.7614992394836693,
+      "f1": 0.6262794603847668
+    }
+  },
+  {
+    "id": "U2L",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\U2\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 434,
+    "micro": {
+      "precision": 0.7322820154477016,
+      "recall": 0.8102224616716017,
+      "f1": 0.7692831314200324
+    },
+    "macro": {
+      "precision": 0.7904093559091889,
+      "recall": 0.7835474815363528,
+      "f1": 0.7726838516120664
+    },
+    "macro_f1_ci": [
+      0.7055573662344246,
+      0.837623357904133
+    ],
+    "metrics": {
+      "precision": 0.7904093559091889,
+      "recall": 0.7835474815363528,
+      "f1": 0.7726838516120664
+    }
+  },
+  {
+    "id": "U2R",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\U2\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 189,
+    "micro": {
+      "precision": 0.23846820381681003,
+      "recall": 0.9573487863027413,
+      "f1": 0.3818263954804554
+    },
+    "macro": {
+      "precision": 0.41225527686751995,
+      "recall": 0.9348896575110193,
+      "f1": 0.5284314798495218
+    },
+    "macro_f1_ci": [
+      0.4136641714639567,
+      0.6448236701961133
+    ],
+    "metrics": {
+      "precision": 0.41225527686751995,
+      "recall": 0.9348896575110193,
+      "f1": 0.5284314798495218
+    }
+  },
+  {
+    "id": "S1L",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S1\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1535,
+    "micro": {
+      "precision": 0.670719213749187,
+      "recall": 0.6693449174041047,
+      "f1": 0.6700313608751318
+    },
+    "macro": {
+      "precision": 0.7496142634944271,
+      "recall": 0.6839756562335784,
+      "f1": 0.6909937354024139
+    },
+    "macro_f1_ci": [
+      0.6226797235205113,
+      0.7567914480524854
+    ],
+    "metrics": {
+      "precision": 0.7496142634944271,
+      "recall": 0.6839756562335784,
+      "f1": 0.6909937354024139
+    }
+  },
+  {
+    "id": "S1R",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S1\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1172,
+    "micro": {
+      "precision": 0.35594281108671616,
+      "recall": 0.82151735489509,
+      "f1": 0.4966846524511642
+    },
+    "macro": {
+      "precision": 0.5077154649626453,
+      "recall": 0.7906249474550275,
+      "f1": 0.5806386301560524
+    },
+    "macro_f1_ci": [
+      0.4764192733854888,
+      0.6852022976961045
+    ],
+    "metrics": {
+      "precision": 0.5077154649626453,
+      "recall": 0.7906249474550275,
+      "f1": 0.5806386301560524
+    }
+  },
+  {
+    "id": "S2L",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S2\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1496,
+    "micro": {
+      "precision": 0.6862240891548756,
+      "recall": 0.6951015161670754,
+      "f1": 0.6906342761824779
+    },
+    "macro": {
+      "precision": 0.76392526283045,
+      "recall": 0.691247720303463,
+      "f1": 0.7028951325893021
+    },
+    "macro_f1_ci": [
+      0.6336025425368512,
+      0.7697505673549787
+    ],
+    "metrics": {
+      "precision": 0.76392526283045,
+      "recall": 0.691247720303463,
+      "f1": 0.7028951325893021
+    }
+  },
+  {
+    "id": "S2R",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\S2\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 1165,
+    "micro": {
+      "precision": 0.34929360284881655,
+      "recall": 0.8293081798359112,
+      "f1": 0.49155201742023164
+    },
+    "macro": {
+      "precision": 0.5074465378532972,
+      "recall": 0.794176074397499,
+      "f1": 0.5802091146422323
+    },
+    "macro_f1_ci": [
+      0.4745117304709731,
+      0.6850786268772182
+    ],
+    "metrics": {
+      "precision": 0.5074465378532972,
+      "recall": 0.794176074397499,
+      "f1": 0.5802091146422323
+    }
+  },
+  {
+    "id": "SNDL",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\SND\\llm\\postmerge.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 366,
+    "micro": {
+      "precision": 0.7477499063515579,
+      "recall": 0.9399641957187582,
+      "f1": 0.8329113781301276
+    },
+    "macro": {
+      "precision": 0.8411407680200298,
+      "recall": 0.9223108970125014,
+      "f1": 0.8615987641073388
+    },
+    "macro_f1_ci": [
+      0.8091267198342813,
+      0.909538468795972
+    ],
+    "metrics": {
+      "precision": 0.8411407680200298,
+      "recall": 0.9223108970125014,
+      "f1": 0.8615987641073388
+    }
+  },
+  {
+    "id": "SNDR",
+    "file": "C:\\Users\\ishfa\\OneDrive - University of South Florida\\Research\\author_ambiguation\\script\\results\\llm_on_baselines_medium_llama32\\SND\\rule\\clusters.csv",
+    "records": 8836,
+    "names": 20,
+    "true_authors": 301,
+    "pred_clusters": 224,
+    "micro": {
+      "precision": 0.2504139734065467,
+      "recall": 0.9642232931454315,
+      "f1": 0.39757546180534603
+    },
+    "macro": {
+      "precision": 0.40274762244973095,
+      "recall": 0.9434297686111435,
+      "f1": 0.5285047933245177
+    },
+    "macro_f1_ci": [
+      0.4280226618440138,
+      0.6294260677255759
+    ],
+    "metrics": {
+      "precision": 0.40274762244973095,
+      "recall": 0.9434297686111435,
+      "f1": 0.5285047933245177
+    }
+  }
+]

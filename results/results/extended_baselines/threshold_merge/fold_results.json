@@ -1,0 +1,1092 @@
+[
+  {
+    "fold": 0,
+    "test_names": [
+      "akihiro_matsumoto",
+      "daniel_huber",
+      "feng_cao",
+      "fuhai_li",
+      "guogang_li",
+      "gurpreet_kaur",
+      "hiroshi_furukawa",
+      "honghai_liu",
+      "jianhua_gao",
+      "jie_guo",
+      "jie_lu",
+      "jingya_li",
+      "jingyang_wang",
+      "jingyun_wang",
+      "kenichi_kato",
+      "liang_gao",
+      "min_dong",
+      "min_gu",
+      "qiming_li",
+      "roberto_chiesa",
+      "rui_zhang",
+      "xiangping_zhang",
+      "xiaohua_hu",
+      "xiaolin_li",
+      "xiaowen_sun",
+      "xiujuan_zhang",
+      "xueliang_li",
+      "yahong_zhang",
+      "ye_wang",
+      "yi_wang",
+      "yingqi_zhang",
+      "yongdong_zhang"
+    ],
+    "threshold": 0.025,
+    "candidate_pairs": 1311,
+    "accepted_decisions": 171,
+    "effective_merges": 158,
+    "selection_history": [
+      {
+        "threshold": -0.05,
+        "macro_f1": 0.6251201266375416,
+        "merges": 3885
+      },
+      {
+        "threshold": -0.025,
+        "macro_f1": 0.6250439487855699,
+        "merges": 3835
+      },
+      {
+        "threshold": 0.0,
+        "macro_f1": 0.624928682096743,
+        "merges": 3620
+      },
+      {
+        "threshold": 0.025,
+        "macro_f1": 0.652357821409474,
+        "merges": 641
+      },
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.608900776442393,
+        "merges": 235
+      },
+      {
+        "threshold": 0.075,
+        "macro_f1": 0.6003398482092057,
+        "merges": 127
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.5981693420022995,
+        "merges": 43
+      },
+      {
+        "threshold": 0.125,
+        "macro_f1": 0.5981398293438005,
+        "merges": 21
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.5981368246818337,
+        "merges": 18
+      },
+      {
+        "threshold": 0.175,
+        "macro_f1": 0.5981289340899201,
+        "merges": 13
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5981202745026141,
+        "merges": 6
+      },
+      {
+        "threshold": 0.225,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.275,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.325,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.375,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.425,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.475,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.525,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.575,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.625,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.675,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.725,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.775,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.5981160802134593,
+        "merges": 0
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "test_names": [
+      "aimin_zhou",
+      "dongxiao_wang",
+      "haichao_liu",
+      "hao_du",
+      "hideaki_miyake",
+      "hua_cui",
+      "jan_klein",
+      "jian_ji",
+      "jianguo_he",
+      "jianhua_qin",
+      "jingxia_li",
+      "jiying_zhang",
+      "ke_tang",
+      "kenji_harada",
+      "li_chen",
+      "meng_wei",
+      "qiang_yu",
+      "qin_zhang",
+      "shihua_huang",
+      "takaaki_tanaka",
+      "wenquan_wang",
+      "xianhong_wang",
+      "xiaofan_wang",
+      "xinjie_zhao",
+      "xiying_zhang",
+      "xuefeng_chen",
+      "yadong_huang",
+      "yao_he",
+      "ye_yuan",
+      "ying_wu",
+      "yongkun_li",
+      "zhenjun_yang"
+    ],
+    "threshold": 0.025,
+    "candidate_pairs": 1276,
+    "accepted_decisions": 174,
+    "effective_merges": 165,
+    "selection_history": [
+      {
+        "threshold": -0.05,
+        "macro_f1": 0.6220481286999102,
+        "merges": 3951
+      },
+      {
+        "threshold": -0.025,
+        "macro_f1": 0.6223184580003648,
+        "merges": 3900
+      },
+      {
+        "threshold": 0.0,
+        "macro_f1": 0.6209194001354482,
+        "merges": 3688
+      },
+      {
+        "threshold": 0.025,
+        "macro_f1": 0.6353233104888248,
+        "merges": 634
+      },
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.5981684892047066,
+        "merges": 255
+      },
+      {
+        "threshold": 0.075,
+        "macro_f1": 0.5887776093367185,
+        "merges": 138
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.5865509529172488,
+        "merges": 44
+      },
+      {
+        "threshold": 0.125,
+        "macro_f1": 0.5865097048506558,
+        "merges": 21
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.58650479280967,
+        "merges": 16
+      },
+      {
+        "threshold": 0.175,
+        "macro_f1": 0.5864981603226298,
+        "merges": 12
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5864929680626599,
+        "merges": 5
+      },
+      {
+        "threshold": 0.225,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.275,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.325,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.375,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.425,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.475,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.525,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.575,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.625,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.675,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.725,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.775,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.5864896421289287,
+        "merges": 0
+      }
+    ]
+  },
+  {
+    "fold": 2,
+    "test_names": [
+      "akira_yamada",
+      "atsushi_kubo",
+      "bin_yu",
+      "bo_zhu",
+      "feng_qiu",
+      "gang_xie",
+      "guanhua_du",
+      "haiyan_du",
+      "hiroshi_miyamoto",
+      "hongwei_bai",
+      "hongxia_ma",
+      "jianguo_tian",
+      "jianping_lei",
+      "jianzhong_zhu",
+      "jie_du",
+      "jingbo_zhao",
+      "jingwei_zhao",
+      "jiyan_liu",
+      "kentaro_shimizu",
+      "sang-heon_lee",
+      "shaowu_zhang",
+      "shulin_chen",
+      "tao_yang",
+      "toshio_sakurai",
+      "wei_ke",
+      "wen_qin",
+      "xiao-dong_luo",
+      "xinhua_zhu",
+      "xuejun_jiang",
+      "xuejun_zhu",
+      "yong_shi",
+      "zhiqiang_cai"
+    ],
+    "threshold": 0.025,
+    "candidate_pairs": 1318,
+    "accepted_decisions": 170,
+    "effective_merges": 164,
+    "selection_history": [
+      {
+        "threshold": -0.05,
+        "macro_f1": 0.6220716040169882,
+        "merges": 3896
+      },
+      {
+        "threshold": -0.025,
+        "macro_f1": 0.6223689395578168,
+        "merges": 3850
+      },
+      {
+        "threshold": 0.0,
+        "macro_f1": 0.622680984232871,
+        "merges": 3634
+      },
+      {
+        "threshold": 0.025,
+        "macro_f1": 0.650360381829719,
+        "merges": 635
+      },
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.6059735264803872,
+        "merges": 239
+      },
+      {
+        "threshold": 0.075,
+        "macro_f1": 0.5958244020381077,
+        "merges": 120
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.5945350993625069,
+        "merges": 40
+      },
+      {
+        "threshold": 0.125,
+        "macro_f1": 0.5944986165142119,
+        "merges": 19
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.594496381300363,
+        "merges": 16
+      },
+      {
+        "threshold": 0.175,
+        "macro_f1": 0.5944877520192123,
+        "merges": 10
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5944835535523492,
+        "merges": 5
+      },
+      {
+        "threshold": 0.225,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.275,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.325,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.375,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.425,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.475,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.525,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.575,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.625,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.675,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.725,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.775,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.5944809537622486,
+        "merges": 0
+      }
+    ]
+  },
+  {
+    "fold": 3,
+    "test_names": [
+      "aimin_li",
+      "bing_wang",
+      "bo_li",
+      "chunjiang_zhao",
+      "feng_chen",
+      "haifeng_wang",
+      "heping_xie",
+      "hong_wan",
+      "hongming_xu",
+      "jianzhou_wang",
+      "jong-seok_lee",
+      "klaus_jung",
+      "liping_zhao",
+      "liqun_ma",
+      "liuqin_chen",
+      "lixin_cao",
+      "peter_neuhaus",
+      "rong_yan",
+      "sang-wook_park",
+      "seiji_kondo",
+      "shaojin_wang",
+      "shaoping_nie",
+      "shuqi_wang",
+      "tadashi_kondo",
+      "teng_wang",
+      "xiaofeng_xie",
+      "xiaogang_wang",
+      "xiaowen_li",
+      "xin_li",
+      "yanxia_zhao",
+      "yi_jin",
+      "yong_cao"
+    ],
+    "threshold": 0.025,
+    "candidate_pairs": 1272,
+    "accepted_decisions": 168,
+    "effective_merges": 160,
+    "selection_history": [
+      {
+        "threshold": -0.05,
+        "macro_f1": 0.6304346439462933,
+        "merges": 3863
+      },
+      {
+        "threshold": -0.025,
+        "macro_f1": 0.6298821683852309,
+        "merges": 3815
+      },
+      {
+        "threshold": 0.0,
+        "macro_f1": 0.6294045204936408,
+        "merges": 3594
+      },
+      {
+        "threshold": 0.025,
+        "macro_f1": 0.6552932872833159,
+        "merges": 639
+      },
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.6142085314119959,
+        "merges": 260
+      },
+      {
+        "threshold": 0.075,
+        "macro_f1": 0.6049173826340002,
+        "merges": 141
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.6029209530496222,
+        "merges": 49
+      },
+      {
+        "threshold": 0.125,
+        "macro_f1": 0.6028780562182283,
+        "merges": 23
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.6028734720120723,
+        "merges": 19
+      },
+      {
+        "threshold": 0.175,
+        "macro_f1": 0.6028631897278716,
+        "merges": 12
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.6028544365469871,
+        "merges": 3
+      },
+      {
+        "threshold": 0.225,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.275,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.325,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.375,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.425,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.475,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.525,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.575,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.625,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.675,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.725,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.775,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.6028517090974119,
+        "merges": 0
+      }
+    ]
+  },
+  {
+    "fold": 4,
+    "test_names": [
+      "changqing_xu",
+      "chao_zhang",
+      "chengliang_zhang",
+      "cuiling_li",
+      "dongqing_wu",
+      "gerd_wagner",
+      "guangsheng_zhou",
+      "guoan_li",
+      "hyung-jin_kim",
+      "ji-guang_li",
+      "ji-jun_zou",
+      "jia_zhou",
+      "jianming_xu",
+      "jifeng_zhang",
+      "jingshan_li",
+      "jun-jie_zhu",
+      "junfeng_ji",
+      "kenji_shimada",
+      "lin_ding",
+      "mathias_herrmann",
+      "pengcheng_zhu",
+      "ping_sun",
+      "takashi_nakamura",
+      "ulrike_schmidt",
+      "wei_chen",
+      "xiang_gao",
+      "xiaojie_xu",
+      "xingyu_zhang",
+      "xiu-li_wang",
+      "yi_ding",
+      "yongfeng_liu",
+      "young-sik_kim"
+    ],
+    "threshold": 0.025,
+    "candidate_pairs": 1301,
+    "accepted_decisions": 160,
+    "effective_merges": 152,
+    "selection_history": [
+      {
+        "threshold": -0.05,
+        "macro_f1": 0.6177144853878086,
+        "merges": 3885
+      },
+      {
+        "threshold": -0.025,
+        "macro_f1": 0.6178551679418385,
+        "merges": 3832
+      },
+      {
+        "threshold": 0.0,
+        "macro_f1": 0.6182722577700474,
+        "merges": 3616
+      },
+      {
+        "threshold": 0.025,
+        "macro_f1": 0.6486007277134,
+        "merges": 647
+      },
+      {
+        "threshold": 0.05,
+        "macro_f1": 0.6080807963866206,
+        "merges": 255
+      },
+      {
+        "threshold": 0.075,
+        "macro_f1": 0.5999019826158608,
+        "merges": 134
+      },
+      {
+        "threshold": 0.1,
+        "macro_f1": 0.5974579561505251,
+        "merges": 48
+      },
+      {
+        "threshold": 0.125,
+        "macro_f1": 0.5974201604609862,
+        "merges": 24
+      },
+      {
+        "threshold": 0.15,
+        "macro_f1": 0.5974152484200004,
+        "merges": 19
+      },
+      {
+        "threshold": 0.175,
+        "macro_f1": 0.5974075539275027,
+        "merges": 13
+      },
+      {
+        "threshold": 0.2,
+        "macro_f1": 0.5973993446989885,
+        "merges": 5
+      },
+      {
+        "threshold": 0.225,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.25,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.275,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.3,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.325,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.35,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.375,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.4,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.425,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.45,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.475,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.5,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.525,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.55,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.575,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.6,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.625,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.65,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.675,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.7,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.725,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.75,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.775,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      },
+      {
+        "threshold": 0.8,
+        "macro_f1": 0.597395415004931,
+        "merges": 0
+      }
+    ]
+  }
+]

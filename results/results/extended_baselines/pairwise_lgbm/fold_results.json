@@ -1,0 +1,1387 @@
+[
+  {
+    "test_fold": 0,
+    "validation_fold": 1,
+    "test_names": [
+      "akihiro_matsumoto",
+      "daniel_huber",
+      "feng_cao",
+      "fuhai_li",
+      "guogang_li",
+      "gurpreet_kaur",
+      "hiroshi_furukawa",
+      "honghai_liu",
+      "jianhua_gao",
+      "jie_guo",
+      "jie_lu",
+      "jingya_li",
+      "jingyang_wang",
+      "jingyun_wang",
+      "kenichi_kato",
+      "liang_gao",
+      "min_dong",
+      "min_gu",
+      "qiming_li",
+      "roberto_chiesa",
+      "rui_zhang",
+      "xiangping_zhang",
+      "xiaohua_hu",
+      "xiaolin_li",
+      "xiaowen_sun",
+      "xiujuan_zhang",
+      "xueliang_li",
+      "yahong_zhang",
+      "ye_wang",
+      "yi_wang",
+      "yingqi_zhang",
+      "yongdong_zhang"
+    ],
+    "train_pairs": 3891,
+    "validation_pairs": 1276,
+    "test_pairs": 1311,
+    "models": {
+      "logistic": {
+        "probability_threshold": 0.49999999999999994,
+        "effective_merges": 689,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7736168783028206,
+          "average_precision": 0.9063904431953806
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.8142882677262789,
+          "average_precision": 0.9350244663093626
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6734699136720825,
+            "merges": 909
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.6740667029572815,
+            "merges": 908
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.6768822760656812,
+            "merges": 907
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.6805712409806963,
+            "merges": 905
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7104770051302178,
+            "merges": 894
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7253096521810136,
+            "merges": 882
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7353088948678638,
+            "merges": 866
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7513542963087403,
+            "merges": 821
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.749490729879605,
+            "merges": 749
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.75459922360533,
+            "merges": 648
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.743380383326229,
+            "merges": 535
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.7229405693612082,
+            "merges": 392
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.697669250658425,
+            "merges": 289
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6583365976365544,
+            "merges": 179
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6414406853628948,
+            "merges": 101
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.6371111281382564,
+            "merges": 53
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6335898647119653,
+            "merges": 27
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6334264730547671,
+            "merges": 14
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6334075479852597,
+            "merges": 6
+          }
+        ]
+      },
+      "lgbm": {
+        "probability_threshold": 0.5499999999999999,
+        "effective_merges": 741,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7978518656484759,
+          "average_precision": 0.9110164855441406
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.8707480304134412,
+          "average_precision": 0.9532241184524817
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.7027581672961296,
+            "merges": 898
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.7377182324527807,
+            "merges": 874
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.7446942375290526,
+            "merges": 862
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.7513517401806743,
+            "merges": 847
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7642858476600047,
+            "merges": 826
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7654488276864153,
+            "merges": 805
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7622572193983923,
+            "merges": 786
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7632265980114823,
+            "merges": 772
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7614880316715409,
+            "merges": 755
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.7626324181930884,
+            "merges": 737
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.768419176867023,
+            "merges": 718
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.7661833499568949,
+            "merges": 697
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.7503964879949164,
+            "merges": 652
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.7336398975406002,
+            "merges": 602
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.7218948824071083,
+            "merges": 530
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.7039495872777952,
+            "merges": 441
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6717988650749587,
+            "merges": 307
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6443142730058673,
+            "merges": 162
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6341853081823554,
+            "merges": 31
+          }
+        ],
+        "feature_importance": {
+          "shared_coauthors": 0.0,
+          "coauthor_jaccard": 0.0,
+          "shared_keywords": 0.0,
+          "keyword_jaccard": 0.0,
+          "same_institution": 0.0,
+          "institution_jaccard": 0.0,
+          "same_venue": 57.0,
+          "venue_jaccard": 629.0,
+          "title_token_jaccard": 1016.0,
+          "reference_jaccard": 0.0,
+          "year_gap": 244.0,
+          "cluster_size_a": 1561.0,
+          "cluster_size_b": 683.0,
+          "embedding_cosine": 1510.0
+        }
+      }
+    }
+  },
+  {
+    "test_fold": 1,
+    "validation_fold": 2,
+    "test_names": [
+      "aimin_zhou",
+      "dongxiao_wang",
+      "haichao_liu",
+      "hao_du",
+      "hideaki_miyake",
+      "hua_cui",
+      "jan_klein",
+      "jian_ji",
+      "jianguo_he",
+      "jianhua_qin",
+      "jingxia_li",
+      "jiying_zhang",
+      "ke_tang",
+      "kenji_harada",
+      "li_chen",
+      "meng_wei",
+      "qiang_yu",
+      "qin_zhang",
+      "shihua_huang",
+      "takaaki_tanaka",
+      "wenquan_wang",
+      "xianhong_wang",
+      "xiaofan_wang",
+      "xinjie_zhao",
+      "xiying_zhang",
+      "xuefeng_chen",
+      "yadong_huang",
+      "yao_he",
+      "ye_yuan",
+      "ying_wu",
+      "yongkun_li",
+      "zhenjun_yang"
+    ],
+    "train_pairs": 3884,
+    "validation_pairs": 1318,
+    "test_pairs": 1276,
+    "models": {
+      "logistic": {
+        "probability_threshold": 0.49999999999999994,
+        "effective_merges": 642,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7011503255509848,
+          "average_precision": 0.8735454800953631
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.7710604450385109,
+          "average_precision": 0.9033810743512241
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6728992744985659,
+            "merges": 960
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.6804600833121,
+            "merges": 953
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.6845592328234893,
+            "merges": 949
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.6879605106611338,
+            "merges": 943
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.6895029263969171,
+            "merges": 938
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.6904686231222807,
+            "merges": 926
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7027828479892375,
+            "merges": 906
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7127509696875556,
+            "merges": 862
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.711381838316036,
+            "merges": 793
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.729145371672042,
+            "merges": 704
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.718582230513273,
+            "merges": 595
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.6878300173986296,
+            "merges": 486
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.6537793881831075,
+            "merges": 363
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.630424752946321,
+            "merges": 271
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6135183502409303,
+            "merges": 179
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.6074866014095495,
+            "merges": 132
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6033186474329322,
+            "merges": 92
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6025724150110445,
+            "merges": 59
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6015474483048742,
+            "merges": 31
+          }
+        ]
+      },
+      "lgbm": {
+        "probability_threshold": 0.3,
+        "effective_merges": 811,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7619408423461466,
+          "average_precision": 0.8898980737791425
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.8170780698198444,
+          "average_precision": 0.9226694882239431
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6748240958937395,
+            "merges": 960
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.6969930925909166,
+            "merges": 940
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.723406007287137,
+            "merges": 922
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.7330813788679582,
+            "merges": 901
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7368506377708437,
+            "merges": 886
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7405060987164753,
+            "merges": 865
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7375063155183981,
+            "merges": 849
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7344483371412314,
+            "merges": 820
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7359770755546737,
+            "merges": 786
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.726093640907503,
+            "merges": 751
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.7200029727617852,
+            "merges": 725
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.7194819703702748,
+            "merges": 694
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.699124558614071,
+            "merges": 654
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6907835188971356,
+            "merges": 612
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6828648748456826,
+            "merges": 552
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.672465366299081,
+            "merges": 490
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6499891499496917,
+            "merges": 403
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6152275640002196,
+            "merges": 263
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6058761626478619,
+            "merges": 125
+          }
+        ],
+        "feature_importance": {
+          "shared_coauthors": 0.0,
+          "coauthor_jaccard": 0.0,
+          "shared_keywords": 0.0,
+          "keyword_jaccard": 0.0,
+          "same_institution": 0.0,
+          "institution_jaccard": 0.0,
+          "same_venue": 39.0,
+          "venue_jaccard": 543.0,
+          "title_token_jaccard": 970.0,
+          "reference_jaccard": 0.0,
+          "year_gap": 182.0,
+          "cluster_size_a": 1458.0,
+          "cluster_size_b": 699.0,
+          "embedding_cosine": 1359.0
+        }
+      }
+    }
+  },
+  {
+    "test_fold": 2,
+    "validation_fold": 3,
+    "test_names": [
+      "akira_yamada",
+      "atsushi_kubo",
+      "bin_yu",
+      "bo_zhu",
+      "feng_qiu",
+      "gang_xie",
+      "guanhua_du",
+      "haiyan_du",
+      "hiroshi_miyamoto",
+      "hongwei_bai",
+      "hongxia_ma",
+      "jianguo_tian",
+      "jianping_lei",
+      "jianzhong_zhu",
+      "jie_du",
+      "jingbo_zhao",
+      "jingwei_zhao",
+      "jiyan_liu",
+      "kentaro_shimizu",
+      "sang-heon_lee",
+      "shaowu_zhang",
+      "shulin_chen",
+      "tao_yang",
+      "toshio_sakurai",
+      "wei_ke",
+      "wen_qin",
+      "xiao-dong_luo",
+      "xinhua_zhu",
+      "xuejun_jiang",
+      "xuejun_zhu",
+      "yong_shi",
+      "zhiqiang_cai"
+    ],
+    "train_pairs": 3888,
+    "validation_pairs": 1272,
+    "test_pairs": 1318,
+    "models": {
+      "logistic": {
+        "probability_threshold": 0.44999999999999996,
+        "effective_merges": 799,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7287926264679313,
+          "average_precision": 0.8870750831098788
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.7004862832702208,
+          "average_precision": 0.8740619687579667
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6450936507210919,
+            "merges": 987
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.6573512211563768,
+            "merges": 981
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.6650428834180427,
+            "merges": 976
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.6737120752509271,
+            "merges": 969
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.6803739461115386,
+            "merges": 952
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.687783826151502,
+            "merges": 932
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.6978912576258753,
+            "merges": 892
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.698662795899649,
+            "merges": 852
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7054279733892933,
+            "merges": 781
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.6991495136647962,
+            "merges": 695
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.6849376967710735,
+            "merges": 602
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.6673541382245928,
+            "merges": 498
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.6395134586023546,
+            "merges": 396
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6157883522916108,
+            "merges": 289
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.5990865402853653,
+            "merges": 197
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.5842952279422865,
+            "merges": 115
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.5728758852436302,
+            "merges": 65
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.5707484633956939,
+            "merges": 32
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.5681288951120256,
+            "merges": 10
+          }
+        ]
+      },
+      "lgbm": {
+        "probability_threshold": 0.3,
+        "effective_merges": 846,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7841223464317977,
+          "average_precision": 0.9029545117288282
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.769292982264963,
+          "average_precision": 0.9009929074510229
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.675956420605912,
+            "merges": 975
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.6964406563418027,
+            "merges": 950
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.7078942495405676,
+            "merges": 921
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.7250786302466805,
+            "merges": 897
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7230347591175375,
+            "merges": 887
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7275469921095761,
+            "merges": 874
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.722797464212298,
+            "merges": 849
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7138818376041813,
+            "merges": 829
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7140474263884751,
+            "merges": 811
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.7093425080873107,
+            "merges": 792
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.6971508875319897,
+            "merges": 765
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.6905574774227965,
+            "merges": 736
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.6842009304613417,
+            "merges": 696
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6812666294044308,
+            "merges": 640
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6690605538538821,
+            "merges": 579
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.64689427410944,
+            "merges": 502
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6197518311859969,
+            "merges": 415
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.5979790134738907,
+            "merges": 272
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.5699561059422407,
+            "merges": 28
+          }
+        ],
+        "feature_importance": {
+          "shared_coauthors": 0.0,
+          "coauthor_jaccard": 0.0,
+          "shared_keywords": 0.0,
+          "keyword_jaccard": 0.0,
+          "same_institution": 0.0,
+          "institution_jaccard": 0.0,
+          "same_venue": 13.0,
+          "venue_jaccard": 444.0,
+          "title_token_jaccard": 747.0,
+          "reference_jaccard": 0.0,
+          "year_gap": 139.0,
+          "cluster_size_a": 1314.0,
+          "cluster_size_b": 596.0,
+          "embedding_cosine": 1037.0
+        }
+      }
+    }
+  },
+  {
+    "test_fold": 3,
+    "validation_fold": 4,
+    "test_names": [
+      "aimin_li",
+      "bing_wang",
+      "bo_li",
+      "chunjiang_zhao",
+      "feng_chen",
+      "haifeng_wang",
+      "heping_xie",
+      "hong_wan",
+      "hongming_xu",
+      "jianzhou_wang",
+      "jong-seok_lee",
+      "klaus_jung",
+      "liping_zhao",
+      "liqun_ma",
+      "liuqin_chen",
+      "lixin_cao",
+      "peter_neuhaus",
+      "rong_yan",
+      "sang-wook_park",
+      "seiji_kondo",
+      "shaojin_wang",
+      "shaoping_nie",
+      "shuqi_wang",
+      "tadashi_kondo",
+      "teng_wang",
+      "xiaofeng_xie",
+      "xiaogang_wang",
+      "xiaowen_li",
+      "xin_li",
+      "yanxia_zhao",
+      "yi_jin",
+      "yong_cao"
+    ],
+    "train_pairs": 3905,
+    "validation_pairs": 1301,
+    "test_pairs": 1272,
+    "models": {
+      "logistic": {
+        "probability_threshold": 0.44999999999999996,
+        "effective_merges": 798,
+        "validation_pair_metrics": {
+          "roc_auc": 0.7679123729707388,
+          "average_precision": 0.9110876281753717
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.7310827405149052,
+          "average_precision": 0.8881870419007526
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6996607785352469,
+            "merges": 963
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.7010310147567462,
+            "merges": 961
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.7077568192851857,
+            "merges": 949
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.702019915691946,
+            "merges": 934
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7145914701203886,
+            "merges": 915
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7277734376801364,
+            "merges": 901
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7358937213400989,
+            "merges": 877
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.73579149016534,
+            "merges": 829
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7371844458937586,
+            "merges": 774
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.7351135330603438,
+            "merges": 704
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.7135794768381338,
+            "merges": 602
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.6962039507121147,
+            "merges": 492
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.665016498298387,
+            "merges": 354
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6385793062414119,
+            "merges": 220
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6138324193524374,
+            "merges": 145
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.5937216513998591,
+            "merges": 77
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.5909426280142844,
+            "merges": 47
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.5901080336572767,
+            "merges": 24
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.5898537725635105,
+            "merges": 7
+          }
+        ]
+      },
+      "lgbm": {
+        "probability_threshold": 0.3,
+        "effective_merges": 868,
+        "validation_pair_metrics": {
+          "roc_auc": 0.8239228346232238,
+          "average_precision": 0.931344684692676
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.7488196561653117,
+          "average_precision": 0.8833378390215962
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.7234589182081603,
+            "merges": 944
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.739150279205582,
+            "merges": 920
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.7373051339417975,
+            "merges": 895
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.7376246017130059,
+            "merges": 876
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7404159367515334,
+            "merges": 857
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7416251634015465,
+            "merges": 843
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7359031574303259,
+            "merges": 831
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7351461554743294,
+            "merges": 822
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7371270241721433,
+            "merges": 805
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.7394971510478634,
+            "merges": 788
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.735258039160989,
+            "merges": 766
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.730854388926548,
+            "merges": 742
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.7268563601349377,
+            "merges": 712
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.7179177511464193,
+            "merges": 671
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.7107264318337031,
+            "merges": 626
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.6996895361066684,
+            "merges": 568
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6858899189388695,
+            "merges": 481
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6548774513922515,
+            "merges": 325
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6219820714482064,
+            "merges": 100
+          }
+        ],
+        "feature_importance": {
+          "shared_coauthors": 0.0,
+          "coauthor_jaccard": 0.0,
+          "shared_keywords": 0.0,
+          "keyword_jaccard": 0.0,
+          "same_institution": 0.0,
+          "institution_jaccard": 0.0,
+          "same_venue": 62.0,
+          "venue_jaccard": 726.0,
+          "title_token_jaccard": 1686.0,
+          "reference_jaccard": 0.0,
+          "year_gap": 373.0,
+          "cluster_size_a": 2142.0,
+          "cluster_size_b": 886.0,
+          "embedding_cosine": 2135.0
+        }
+      }
+    }
+  },
+  {
+    "test_fold": 4,
+    "validation_fold": 0,
+    "test_names": [
+      "changqing_xu",
+      "chao_zhang",
+      "chengliang_zhang",
+      "cuiling_li",
+      "dongqing_wu",
+      "gerd_wagner",
+      "guangsheng_zhou",
+      "guoan_li",
+      "hyung-jin_kim",
+      "ji-guang_li",
+      "ji-jun_zou",
+      "jia_zhou",
+      "jianming_xu",
+      "jifeng_zhang",
+      "jingshan_li",
+      "jun-jie_zhu",
+      "junfeng_ji",
+      "kenji_shimada",
+      "lin_ding",
+      "mathias_herrmann",
+      "pengcheng_zhu",
+      "ping_sun",
+      "takashi_nakamura",
+      "ulrike_schmidt",
+      "wei_chen",
+      "xiang_gao",
+      "xiaojie_xu",
+      "xingyu_zhang",
+      "xiu-li_wang",
+      "yi_ding",
+      "yongfeng_liu",
+      "young-sik_kim"
+    ],
+    "train_pairs": 3866,
+    "validation_pairs": 1311,
+    "test_pairs": 1301,
+    "models": {
+      "logistic": {
+        "probability_threshold": 0.39999999999999997,
+        "effective_merges": 864,
+        "validation_pair_metrics": {
+          "roc_auc": 0.8184164936547002,
+          "average_precision": 0.9359691877157301
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.7662804121948091,
+          "average_precision": 0.9119198221856588
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6540153459609818,
+            "merges": 979
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.661739532190973,
+            "merges": 972
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.661739532190973,
+            "merges": 972
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.6747666596482815,
+            "merges": 967
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.6775005033658033,
+            "merges": 963
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.6864832733865638,
+            "merges": 950
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7049876895786795,
+            "merges": 925
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.719198308828567,
+            "merges": 870
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7189779280825034,
+            "merges": 805
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.7168488790133827,
+            "merges": 702
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.697541376554591,
+            "merges": 576
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.6643029013820059,
+            "merges": 435
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.6418421900899944,
+            "merges": 309
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6116620885411918,
+            "merges": 185
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.5944957655718613,
+            "merges": 109
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.5902351346505696,
+            "merges": 64
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.5874978361296894,
+            "merges": 30
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.5869819690330564,
+            "merges": 11
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.5868794204966046,
+            "merges": 4
+          }
+        ]
+      },
+      "lgbm": {
+        "probability_threshold": 0.3,
+        "effective_merges": 857,
+        "validation_pair_metrics": {
+          "roc_auc": 0.85575270517386,
+          "average_precision": 0.9474446393993402
+        },
+        "test_pair_metrics": {
+          "roc_auc": 0.8101740995709867,
+          "average_precision": 0.9293260171743264
+        },
+        "threshold_history": [
+          {
+            "threshold": 0.05,
+            "macro_f1": 0.6864750932789184,
+            "merges": 953
+          },
+          {
+            "threshold": 0.1,
+            "macro_f1": 0.7095381960374288,
+            "merges": 920
+          },
+          {
+            "threshold": 0.15,
+            "macro_f1": 0.7107620158469403,
+            "merges": 908
+          },
+          {
+            "threshold": 0.2,
+            "macro_f1": 0.7236467427502361,
+            "merges": 883
+          },
+          {
+            "threshold": 0.25,
+            "macro_f1": 0.7247456497940103,
+            "merges": 869
+          },
+          {
+            "threshold": 0.3,
+            "macro_f1": 0.7305365179678363,
+            "merges": 851
+          },
+          {
+            "threshold": 0.35,
+            "macro_f1": 0.7265856031960658,
+            "merges": 837
+          },
+          {
+            "threshold": 0.39999999999999997,
+            "macro_f1": 0.7260961955848633,
+            "merges": 816
+          },
+          {
+            "threshold": 0.44999999999999996,
+            "macro_f1": 0.7236823980529223,
+            "merges": 793
+          },
+          {
+            "threshold": 0.49999999999999994,
+            "macro_f1": 0.721974713810961,
+            "merges": 775
+          },
+          {
+            "threshold": 0.5499999999999999,
+            "macro_f1": 0.7215074553914965,
+            "merges": 753
+          },
+          {
+            "threshold": 0.6,
+            "macro_f1": 0.7122173676322092,
+            "merges": 724
+          },
+          {
+            "threshold": 0.65,
+            "macro_f1": 0.7080744397090406,
+            "merges": 693
+          },
+          {
+            "threshold": 0.7,
+            "macro_f1": 0.6948582604543232,
+            "merges": 660
+          },
+          {
+            "threshold": 0.75,
+            "macro_f1": 0.6853852296143705,
+            "merges": 612
+          },
+          {
+            "threshold": 0.7999999999999999,
+            "macro_f1": 0.6761499976275018,
+            "merges": 558
+          },
+          {
+            "threshold": 0.85,
+            "macro_f1": 0.6547388526840487,
+            "merges": 464
+          },
+          {
+            "threshold": 0.9,
+            "macro_f1": 0.6335023206029855,
+            "merges": 326
+          },
+          {
+            "threshold": 0.95,
+            "macro_f1": 0.6052337956357379,
+            "merges": 138
+          }
+        ],
+        "feature_importance": {
+          "shared_coauthors": 0.0,
+          "coauthor_jaccard": 0.0,
+          "shared_keywords": 0.0,
+          "keyword_jaccard": 0.0,
+          "same_institution": 0.0,
+          "institution_jaccard": 0.0,
+          "same_venue": 94.0,
+          "venue_jaccard": 1020.0,
+          "title_token_jaccard": 2751.0,
+          "reference_jaccard": 0.0,
+          "year_gap": 483.0,
+          "cluster_size_a": 3022.0,
+          "cluster_size_b": 1142.0,
+          "embedding_cosine": 3128.0
+        }
+      }
+    }
+  }
+]
